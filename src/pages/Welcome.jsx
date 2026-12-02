@@ -4,7 +4,6 @@ import { rememberAffiliate } from '../utils/affiliateTracking'
 import logo from '../assets/she-logo.webp'
 import hidratanteImage from '../assets/cart/hidratante.webp'
 import stickImage from '../assets/cart/stick-clareador.webp'
-import blackFridayImage from '../assets/black-friday-gold.png'
 
 const options = [
   {
@@ -98,7 +97,6 @@ export default function Welcome({ affiliateSlug = null, affiliate = null }) {
 
         <section className="she-welcome-card relative z-10 w-full max-w-xl rounded-[1.75rem] md:rounded-[2.5rem] bg-white/80 backdrop-blur-xl border border-white shadow-[0_30px_100px_rgba(0,0,0,0.10)] px-5 py-6 sm:px-6 sm:py-8 md:px-10 md:py-12">
           <div className="flex flex-col items-center mb-5 sm:mb-6">
-            <img src={blackFridayImage} alt="Black Friday" className="mb-2 w-56 max-w-[82%] sm:w-64 md:w-72 drop-shadow-sm" loading="eager" />
             <img src={logo} alt="She" className="w-32 sm:w-36 md:w-52 opacity-90" loading="eager" />
           </div>
 
@@ -182,8 +180,7 @@ export default function Welcome({ affiliateSlug = null, affiliate = null }) {
         }
         .she-welcome-card::-webkit-scrollbar { display: none; }
         .she-welcome-card > div:first-child { margin-bottom: clamp(8px, 1.8dvh, 24px); }
-        .she-welcome-card > div:first-child img:last-child { width: clamp(130px, 22dvh, 280px); }
-        .she-welcome-card > div:first-child img:first-child { width: clamp(280px, 48dvh, 520px); max-width: 100%; max-height: 150px; object-fit: contain; }
+        .she-welcome-card > div:first-child img { width: clamp(130px, 22dvh, 280px); max-width: 100%; max-height: 120px; object-fit: contain; }
         .she-welcome-card p { line-height: 1.35; }
         .she-welcome-card input { padding-top: clamp(8px, 1.5dvh, 12px); padding-bottom: clamp(8px, 1.5dvh, 12px); }
         .she-welcome-card #she-options { margin-top: clamp(10px, 2dvh, 24px); gap: clamp(8px, 1.8dvh, 20px); }
